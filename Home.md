@@ -1,4 +1,1 @@
 #Home
-    var throttle = function(){
-
-    }
