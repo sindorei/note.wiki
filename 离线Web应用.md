@@ -4,9 +4,9 @@ Manifest文件
 Application Cache的浏览器事件
 
 特点：
-manifest文件有变化才更新
-一次必须更新manifest中的所有文件
-下次才生效
+* manifest文件有变化才更新
+* 一次必须更新manifest中的所有文件
+* 下次才生效
 
 会有更新延迟和更新失败的情况
 
