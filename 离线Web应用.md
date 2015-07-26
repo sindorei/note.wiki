@@ -15,7 +15,12 @@ Application Cache的浏览器事件
 
 ## Web SQL
 关系数据库 通过SQL语句访问
-
+  * 浏览器的本地数据库
+    占用资源少、处理速度快
+  * 三个核心方法
+    * openDatabase：使用现有数据库或新建
+    * transaction：事物提交或回滚
+    * executeSql：执行真是的SQL查询
 ## IndexDB
 索引数据库
 
