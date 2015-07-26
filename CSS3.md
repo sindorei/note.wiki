@@ -15,8 +15,8 @@ E:checked 选中状态 匹配选中的复选框或单选按钮表单元素
 E:enabled 启用状态 匹配所以启用的表单元素
 E:disabled 不可用状态 匹配所以禁用的表单元素
 * 结构伪类选择器 （ie9+）
-* * E:first-child  
-* * E:last-child
+  * E:first-child  
+  * E:last-child
 E:root  选择元素E所在文档的根元素  html文档中，根元素始终为html
 E F:nth-child(n)
 E F:nth-last-child(n) 倒数
